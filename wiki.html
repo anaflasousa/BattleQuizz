@@ -1,132 +1,142 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BattleQuizz</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Wiki | BattleQuizz</title>
+    <link rel="icon" href="imagens/caveira.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Quicksand:wght@600;700;800&family=Cinzel:wght@600;700;900&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="wiki.css">
+    <link rel="stylesheet" href="style.css">
 </head>
+<body id="topo">
+    <header class="site-header"><div class="in">
+        <a href="home.html" class="logo"><img src="imagens/caveira.png" alt="Caveira">BattleQuizz</a>
+        <nav><ul><li><a href="home.html">Home</a></li><li><a href="wiki.html" class="active">Wiki</a></li><li><a href="midia.html">Mídia</a></li><li><a href="att.html">Atualizações</a></li><li><a href="info.html">Sobre nós</a></li></ul></nav>
+        <a href="home.html#download" class="btn sm"><i class="fa-solid fa-download"></i>Baixar jogo</a>
+        <a href="https://www.ifrn.edu.br" class="header-ifrn" target="_blank" rel="noopener" aria-label="IFRN"><img src="imagens/ifrnPequeno.png" alt="IFRN"></a>
+    </div></header>
 
-<body>
-    <header>BattleQuizz Wiki</header>
+    <div class="hero-mini">
+        <h1>Wiki do jogo</h1>
+        <p>Cenários, sistemas e bastidores do BattleQuizz.</p>
+        <div class="orn" style="max-width:260px;margin:18px auto 0"><span></span></div>
+    </div>
 
-    <div class="layout">
-        <aside>
-            <div class="navEsquerda">
-                <h3><i class="fa-solid fa-compass me-2" style="color: #8b3a3a;"></i>Guia de Navegação</h3>
-
-                <a href="#historia">História</a>
-                <a href="#personagens">Personagens</a>
-                <a href="#criacao">Criação</a>
-                <a href="#curiosidades">Curiosidades</a>
-            </div>
+    <div class="page">
+        <aside class="toc">
+            <h3>Nesta página</h3>
+            <a href="#historia">História</a><a href="#cenarios">Cenários</a><a href="#quiz">Quiz e moedas</a><a href="#lojas">Lojas e inventário</a><a href="#itens">Itens e combate</a><a href="#controles">Controles</a><a href="#personagens">Personagens</a><a href="#interfaces">Interfaces</a><a href="#objetivos">Objetivos</a><a href="#criacao">Criação</a>
+            <a href="#topo" class="topo"><i class="fa-solid fa-arrow-up"></i> Voltar ao topo</a>
         </aside>
 
         <main>
-            <section id="historia" class="card">
-
-                <div class="bordaTopicos"><h2>História</h2></div>
-
-                <h3>Contexto</h3>
-                <p>
-                    Botar a história do jogo pipipopopo...
-                </p>
-
-                <h3>Reino</h3>
-                <p>Sobre o reino...</p>
-
+            <section id="historia" class="panel">
+                <h2><i class="fa-solid fa-book-open"></i>História</h2>
+                <h3>O reino</h3>
+                <p>A história se passa em um pequeno reino governado por um rei que está no fim da vida e não tem herdeiros. Para escolher quem vai sucedê-lo no trono, ele reúne os habitantes do reino interessados em disputar o posto e os submete a desafios que exigem conhecimento e habilidade de batalha.</p>
+                <h3>O papel do jogador</h3>
+                <p>O jogador assume o papel de um dos guerreiros da disputa. Seu objetivo é responder às perguntas escolhidas pelo professor e enfrentar os monstros do castelo para provar que é capaz de assumir o trono.</p>
+                <h3>Por que medieval?</h3>
+                <p>A temática medieval foi escolhida para criar um ambiente lúdico, diferente do contexto habitual da sala de aula. Castelos, guerreiros e combates aproximam a experiência de uma aventura, e as perguntas e os combates aparecem como etapas da mesma jornada.</p>
             </section>
-
-            <section id="elementos" class="card">
-
-                <div class="bordaTopicos"><h2>Tipos de Conhecimentos</h2></div>
-
-                <div class="elemento">
-                    <h3>Lógico</h3>
-                    <p>Características do conhecimento Lógico...</p>
-                </div>
-
-                <div class="elemento">
-                    <h3>Musical</h3>
-                    <p>Características do conhecimento Musical...</p>
-                </div>
-
-                <div class="elemento">
-                    <h3>Linguístico</h3>
-                    <p>Características do conhecimento Linguístico...</p>
-                </div>
-
-                <div class="elemento">
-                    <h3>Naturalista</h3>
-                    <p>Características do conhecimento Naturalista...</p>
-                </div>
-
-                <div class="elemento">
-                    <h3>Corporal</h3>
-                    <p>Características do conhecimento Corporal...</p>
-                </div>
-
-
+            <section id="cenarios" class="panel">
+                <h2><i class="fa-solid fa-map-location-dot"></i>Cenários</h2>
+                <p>O jogo é dividido em três tipos de cena: o castelo, a cidade e as salas de combate.</p>
+                <div class="item"><h3>Masmorra</h3><p>Uma prisão medieval, com celas, estruturas desgastadas e iluminação sombria. É onde o jogador começa a jornada (o ponto de <em>spawn</em>) e onde fica a <strong>Mesa de Perguntas</strong>, com a qual ele interage para abrir o quiz.</p></div>
+                <div class="item"><h3>Hall de entrada</h3><p>Depois de sair da masmorra por uma escada, o jogador chega ao hall, onde está a porta de saída do castelo. Nas laterais ficam quatro portas numeradas de 1 a 4, que levam às salas de combate.</p></div>
+                <div class="item"><h3>Parte de trás da masmorra</h3><p>Há uma escada e corredores interditados atrás da entrada da masmorra. Essa área não tem função na jogabilidade e foi mantida como possibilidade de expansão em atualizações futuras.</p></div>
+                <div class="item"><h3>Fora do castelo</h3><p>Ao sair pela porta principal, o jogador encontra um jardim ao redor do castelo e as muralhas que delimitam o território. Perto do portão fica uma ponte que liga o castelo à cidade.</p></div>
+                <div class="item"><h3>Cidade</h3><p>Um ambiente cercado por montanhas, com casas, postes de iluminação e trilhas que levam a dois estabelecimentos: a loja de armas e a loja de poções.</p></div>
+                <div class="item"><h3>Salas de combate</h3><p>Ambientes fechados e menores que o castelo, com pilastras e elementos decorativos nas paredes. O inimigo fica no centro da sala. Em uma área elevada, acessível por uma pequena escada, há um tesouro e moedas isolados por uma grade, que são as recompensas após o combate. A dificuldade aumenta conforme o número da porta, mas apenas duas das quatro salas foram implementadas.</p></div>
             </section>
-
-            <section id="personagens" class="card">
-
-                <div class="bordaTopicos"><h2>Personagens</h2></div>
-
-                <div class="personagem">
-                    <h3>Vampira</h3>
-
-                    <p>Descrição da vampira</p>
-                </div>
-
-                <div class="personagem">
-                    <h3>Mago</h3>
-
-                    <p>Descrição do mago</p>
-                </div>
-
+            <section id="quiz" class="panel">
+                <h2><i class="fa-solid fa-circle-question"></i>Quiz e moedas</h2>
+                <h3>Como funciona o quiz</h3>
+                <p>Ao se aproximar da Mesa de Perguntas, o jogador vê a indicação para pressionar <kbd>E</kbd>. Ao interagir, o personagem para de se mover e o painel do quiz aparece.</p>
+                <ul><li>As perguntas aparecem uma por vez, com quatro alternativas identificadas pelas letras A, B, C e D.</li><li>Cada questão tem uma contagem regressiva, com tempo limite padrão de dez segundos.</li><li>A alternativa escolhida fica verde se estiver certa e vermelha se estiver errada.</li><li>Se o tempo acabar antes da resposta, a questão conta como erro e não rende moedas.</li><li>Depois de cada questão, o botão “Próxima” libera a pergunta seguinte.</li><li>No fim, uma tela de feedback mostra acertos, erros e o total de moedas conquistadas. O botão “Fechar” devolve o controle ao jogador.</li></ul>
+                <h3>Como se ganham moedas</h3>
+                <p>No quiz, cada resposta correta rende uma quantidade fixa de moedas mais uma parcela variável, calculada pelo tempo restante: quanto mais rápido o acerto, maior a recompensa. O total conquistado é somado à carteira no final do quiz.</p>
+                <p>A outra forma de ganhar moedas é nas salas de recompensa do castelo. Depois de derrotar o inimigo da sala, a grade é liberada e o jogador pode coletar as moedas apontando a câmera para cada uma e pressionando <kbd>E</kbd>. Cada moeda coletada vale 5 unidades.</p>
+                <h3>Como as perguntas são cadastradas</h3>
+                <p>As perguntas ficam em um arquivo de texto (.txt) com formato padronizado: o enunciado na primeira linha, as quatro alternativas (A, B, C e D) em linhas separadas e, na última linha, a letra da resposta correta, sem linhas em branco entre elas. Não há limite de perguntas no arquivo.</p>
             </section>
-
-            <section id="criacao" class="card">
-                <div class="bordaTopicos"><h2>Processo de Criação</h2></div>
-
-                <ul>
-
-                    <li>Ideia Inicial</li>
-                    <li>Protótipos no Unity</li>
-                    <li>Inspirações</li>
-                    <li>Interfaces</li>
-
-                </ul>
-
+            <section id="lojas" class="panel">
+                <h2><i class="fa-solid fa-shop"></i>Lojas e inventário</h2>
+                <h3>Lojas</h3>
+                <p>As lojas ficam na cidade. A <strong>loja de armas</strong> está no fim da trilha mais longa e tem tendas com espadas, machados e escudos. A <strong>loja de poções</strong> fica na trilha mais curta, em uma tenda com uma NPC de aparência de bruxa e uma estante de poções.</p>
+                <p>Para comprar, o jogador olha para o item, vê o nome e o preço e pressiona <kbd>E</kbd>. A compra só acontece se houver moedas suficientes e espaço no inventário. Se faltar uma das duas coisas, uma mensagem avisa. Quando a compra é concluída, o valor sai da carteira, toca um efeito sonoro e o item vai para o inventário.</p>
+                <h3>Inventário</h3>
+                <p>O inventário abre e fecha com <kbd>Tab</kbd> e é organizado em espaços chamados <em>slots</em>, cada um ligado a uma tecla numérica. Pressionar a tecla do slot equipa o item na mão do personagem, e pressionar de novo o guarda. Poções consumíveis são usadas com <kbd>Q</kbd>, e quando a quantidade chega a zero o espaço é liberado.</p>
             </section>
-
-            <section id="curiosidades" class="card">
-
-                <div class="bordaTopicos"><h2>Curiosidades</h2>
-
-                <ul>
-
-                    <li>O jogo deveria ser Multiplayer</li>
-                    <li>As perguntas apareceriam durante as batalhas</li>
-                    <li>Começamos com a ideia já no 2° ano do ensino médio</li>
-                </ul>
+            <section id="itens" class="panel">
+                <h2><i class="fa-solid fa-shield-halved"></i>Itens e combate</h2>
+                <h3>Equipamentos</h3>
+                <div class="item"><h3>Armas</h3><p>Armas corpo a corpo, como espadas e machados de diferentes níveis. As mais fortes e mais caras têm modelos mais detalhados.</p></div>
+                <div class="item"><h3>Escudos</h3><p>Têm materiais, designs e tamanhos diferentes. O escudo é ativado com a tecla <kbd>X</kbd> e dura 2 segundos. Enquanto está ativo, o jogador não perde vida, mas o escudo tem durabilidade própria, que diminui, e depois da defesa há um tempo de recarga. A velocidade do personagem também fica menor durante a defesa.</p></div>
+                <div class="item"><h3>Poções consumíveis</h3><p>Usadas com <kbd>Q</kbd>. A poção de <strong>cura</strong> restaura vida, a de <strong>fortalecimento</strong> aumenta o dano causado e a de <strong>resistência</strong> reduz o dano recebido.</p></div>
+                <div class="item"><h3>Poções arremessáveis</h3><p>Lançadas contra os chefes. A de <strong>envenenamento</strong> causa dano gradual, a de <strong>congelamento</strong> impede o chefe de se mover ou atacar por um tempo e a de <strong>lentidão</strong> reduz a velocidade dele.</p></div>
+                <h3>Como é o combate</h3>
+                <p>Para lutar, o jogador volta ao castelo, vai aos corredores laterais e pressiona <kbd>E</kbd> perto de uma das portas numeradas. O inimigo persegue o jogador quando ele chega perto e ataca quando está ao alcance, respeitando um intervalo entre os golpes.</p>
+                <p>O jogador ataca com o botão esquerdo do mouse, com intervalo de 0,5 segundo entre os golpes. O dano é o valor da arma, multiplicado pelos efeitos ativos, como a poção de fortalecimento.</p>
+                <p>A vida do jogador e a dos inimigos são controladas pelo mesmo sistema. Se a vida do jogador chega a zero, aparece a tela de <strong>Game Over</strong>. Se o chefe da sala é derrotado, a grade da sala de recompensas é liberada.</p>
             </section>
-
+            <section id="controles" class="panel">
+                <h2><i class="fa-solid fa-keyboard"></i>Controles</h2>
+                <p>O jogo é jogado em computador, com teclado e mouse.</p>
+                <img class="shot" src="imagens/controles.jpeg" alt="Mapa de controles do jogo: teclado e mouse">
+                <div class="teclas"><div class="tecla"><kbd>E</kbd><span>Interagir (mesa de perguntas, portas, lojas e moedas)</span></div><div class="tecla"><kbd>Tab</kbd><span>Abrir e fechar o inventário</span></div><div class="tecla"><kbd>Teclas numéricas</kbd><span>Equipar o item do slot</span></div><div class="tecla"><kbd>Q</kbd><span>Usar poção consumível</span></div><div class="tecla"><kbd>X</kbd><span>Usar o escudo</span></div><div class="tecla"><kbd>Botão esquerdo</kbd><span>Atacar</span></div></div>
+            </section>
+            <section id="personagens" class="panel">
+                <h2><i class="fa-solid fa-hat-wizard"></i>Personagens</h2>
+                <div class="grid"><div class="card"><img class="retrato" src="imagens/rei.png" alt="Rei"><h3>Rei</h3><p>Aparece no menu principal e na tela de carregamento e não é jogável. Foi desenvolvido e ilustrado pela própria equipe.</p></div><div class="card"><div class="avatar"></div><h3>Eve e Warrock</h3><p>Modelos 3D da plataforma Mixamo usados no jogo.</p></div><div class="card"><div class="avatar"></div><h3>NPC da loja de poções</h3><p>Personagem com aparência de bruxa, que fica na tenda da loja.</p></div></div>
+                <p style="margin-top:18px">As animações do jogador vêm do <em>Starter Assets</em> da Unity, complementadas por animações do Mixamo. Os outros personagens também usam animações do Mixamo.</p>
+            </section>
+            <section id="interfaces" class="panel">
+                <h2><i class="fa-solid fa-window-maximize"></i>Interfaces</h2>
+                <p>As telas foram prototipadas no Figma e feitas com o sistema de interface da Unity, seguindo uma paleta de cores própria para reforçar o clima medieval.</p>
+                <div class="item"><h3>Menu principal</h3><p>Aparece quando o jogo abre e tem três opções: iniciar uma nova partida, abrir as configurações e sair. A ilustração do rei e os tons de vinho dão o clima de suspense.</p></div>
+                <div class="item"><h3>Tela do jogador</h3><p>A barra de vida fica no canto superior esquerdo, com o indicador de moedas logo abaixo. No canto superior direito fica o painel de objetivos, que mostra a tarefa atual. As cores são neutras para não competir com o ambiente do jogo.</p></div>
+                <div class="item"><h3>Tela de perguntas</h3><p>Foram desenhadas quatro propostas no Figma, e a equipe escolheu uma para implementar. A pergunta fica na parte superior, com as alternativas A a D, a contagem regressiva e as moedas do jogador.</p></div>
+                <div class="item"><h3>Tela de feedback</h3><p>Resume o desempenho no quiz: acertos, erros e moedas obtidas.</p></div>
+            </section>
+            <section id="objetivos" class="panel">
+                <h2><i class="fa-solid fa-bullseye"></i>Sistema de objetivos</h2>
+                <p>Para o jogador não se perder entre a cidade e o castelo, o painel de objetivos mostra sempre a próxima meta. A progressão segue quatro etapas:</p>
+                <ol class="passos">
+                    <li><strong>Primeira fase do quiz:</strong> responder às perguntas para acumular moedas, de acordo com o desempenho e a rapidez.</li>
+                    <li><strong>Aquisição de equipamentos:</strong> visitar as lojas da cidade para comprar armas, escudos ou poções.</li>
+                    <li><strong>Exploração e combate no castelo:</strong> enfrentar os inimigos das salas até derrotar o primeiro chefe.</li>
+                    <li><strong>Novo ciclo:</strong> depois do primeiro chefe, recomeçar com um novo conjunto de perguntas para juntar recursos e enfrentar um segundo inimigo, mais forte que o anterior.</li>
+                </ol>
+            </section>
+            <section id="criacao" class="panel">
+                <h2><i class="fa-solid fa-hammer"></i>Processo de criação</h2>
+                <h3>Ideia inicial</h3>
+                <p>A equipe estudou jogos educativos de referência, como o Kahoot!, e percebeu que a experiência dele termina quando a partida acaba, sem continuidade nem recompensas acumuladas. A decisão foi manter o quiz objetivo, com retorno imediato, e ampliá-lo com um ciclo de progressão em um ambiente explorável: acertos rendem moedas, moedas compram equipamentos e equipamentos preparam o jogador para os combates.</p>
+                <h3>Planejamento</h3>
+                <p>Os ambientes foram planejados em um mapa feito à mão em uma folha A4 e simulados no jogo The Sims. A equipe se reunia toda semana, com o orientador, para dividir as tarefas, que eram registradas no Trello. Não havia funções fixas: todas as integrantes trabalharam com todas as ferramentas.</p>
+                <h3>Ferramentas</h3>
+                <ul><li>Unity 6.4 (versão 6000.4.3f1) e C#, com o Visual Studio 2022</li><li>Figma, para os protótipos de interface</li><li>Mixamo, para personagens 3D e animações</li><li>Blender, para modelar parte dos equipamentos</li><li>Audacity, para cortar e ajustar os arquivos de áudio</li><li>Git e GitHub, para o trabalho colaborativo, com Git LFS, Google Drive e OneDrive para compartilhar arquivos</li></ul>
+                <h3>Pausa e retomada</h3>
+                <p>O desenvolvimento ficou parado no segundo semestre de 2025, por compromissos acadêmicos e institucionais da equipe. A construção do jogo começou de fato no início de 2026.</p>
+                <h3>Como o jogo guarda os dados</h3>
+                <p>O personagem é mantido ao trocar de cena, e o saldo de moedas é salvo no computador para continuar entre uma sessão e outra. Como esse armazenamento é local, o jogador pode alterar o valor, e por isso ele não serve para rankings.</p>
+                <h3>Testes</h3>
+                <p>Houve testes internos feitos pela equipe, testes com amigos, colegas e integrantes do NOCS Lab do IFRN, e testes acompanhados pelo orientador. Os testes verificaram o funcionamento do jogo, a compreensão dos comandos, as colisões nos cenários e o equilíbrio entre as moedas ganhas e os preços da loja.</p>
+            </section>
 
         </main>
-
-
-
     </div>
-</body>
 
+    <footer class="site-footer">
+        <div class="footer-identidade">
+            <span class="plate"><img src="imagens/ifrnGrande.png" alt="Instituto Federal do Rio Grande do Norte"></span>
+            <p><i class="fa-solid fa-graduation-cap"></i>Projeto desenvolvido para fins acadêmicos. &copy; 2026 BattleQuizz. Direitos reservados aos autores e ao IFRN.</p>
+        </div>
+    </footer>
+    <script src="site.js"></script>
+</body>
 </html>

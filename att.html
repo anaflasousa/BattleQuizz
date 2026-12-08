@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atualizações | BattleQuizz</title>
+    <link rel="icon" href="imagens/caveira.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="topo">
+    <header class="site-header"><div class="in">
+        <a href="home.html" class="logo"><img src="imagens/caveira.png" alt="Caveira">BattleQuizz</a>
+        <nav><ul><li><a href="home.html">Home</a></li><li><a href="wiki.html">Wiki</a></li><li><a href="midia.html">Mídia</a></li><li><a href="att.html" class="active">Atualizações</a></li><li><a href="info.html">Sobre nós</a></li></ul></nav>
+        <a href="home.html#download" class="btn sm"><i class="fa-solid fa-download"></i>Baixar jogo</a>
+        <a href="https://www.ifrn.edu.br" class="header-ifrn" target="_blank" rel="noopener" aria-label="IFRN"><img src="imagens/ifrnPequeno.png" alt="IFRN"></a>
+    </div></header>
+
+    <div class="hero-mini">
+        <h1>Atualizações</h1>
+        <p>O estado atual do jogo, o caminho até aqui e o que vem pela frente.</p>
+        <div class="orn" style="max-width:260px;margin:18px auto 0"><span></span></div>
+    </div>
+
+    <div class="page">
+        <aside class="toc">
+            <h3>Nesta página</h3>
+            <a href="#estado">Estado atual</a><a href="#historico">Linha do tempo</a><a href="#conhecidos">Limitações</a><a href="#proximos">Próximos passos</a><a href="#feedback">Encontrou um erro?</a>
+            <a href="#topo" class="topo"><i class="fa-solid fa-arrow-up"></i> Voltar ao topo</a>
+        </aside>
+
+        <main>
+            <section id="estado" class="panel">
+                <h2><i class="fa-solid fa-bolt"></i>Estado atual</h2>
+                <p class="lead">A versão atual é jogável e foi desenvolvida em Unity, com C#, para computadores com teclado e mouse. Ela reúne os principais sistemas da proposta: exploração, perguntas e respostas, moedas, lojas, inventário e combate.</p>
+                <div class="item"><h3>Ambiente medieval explorável</h3><p>Atendido</p></div>
+                <div class="item"><h3>Perguntas de múltipla escolha</h3><p>Atendido</p></div>
+                <div class="item"><h3>Sistema de objetivos</h3><p>Atendido</p></div>
+                <div class="item"><h3>Recompensas em moedas</h3><p>Atendido</p></div>
+                <div class="item"><h3>Loja de equipamentos</h3><p>Atendido</p></div>
+                <div class="item"><h3>Combates com diferentes dificuldades</h3><p>Parcialmente atendido: das quatro salas de combate planejadas, duas estão funcionais</p></div>
+            </section>
+            <section id="historico" class="panel">
+                <h2><i class="fa-solid fa-clock-rotate-left"></i>Linha do tempo do projeto</h2>
+                <div class="tempo">
+                    <div class="versao"><h3>Pesquisa e concepção</h3><p>Pesquisa de jogos de referência, como o Kahoot!, e reuniões com o orientador. Foram definidos a estética medieval, o ciclo de jogabilidade (perguntas, moedas, compras e combates) e o uso de um arquivo externo para as perguntas.</p></div>
+                    <div class="versao"><h3>Estudo das ferramentas</h3><p>A equipe estudou a Unity por uma playlist criada pelo orientador, com testes e rascunhos. As demais ferramentas foram aprendidas conforme as tarefas surgiam.</p></div>
+                    <div class="versao"><h3>Pausa no desenvolvimento</h3><span class="data">2º semestre de 2025</span><p>Pausa por compromissos acadêmicos e institucionais da equipe.</p></div>
+                    <div class="versao"><h3>Retomada e construção do jogo</h3><span class="data">Início de 2026</span><p>Com o orientador, a equipe definiu as prioridades e começou a construir o jogo, em ciclos semanais de entrega.</p></div>
+                    <div class="versao"><h3>Testes</h3><p>Testes internos, com amigos, colegas e integrantes do NOCS Lab, e com o orientador, seguidos de correções.</p></div>
+                </div>
+            </section>
+            <section id="conhecidos" class="panel">
+                <h2><i class="fa-solid fa-bug"></i>Limitações conhecidas</h2>
+                <ul><li>As perguntas ficam em um arquivo .txt, e o caminho desse arquivo precisa ser informado no Inspector da Unity. Por isso, trocar as perguntas exige abrir o projeto na Unity.</li><li>Não existe uma tela para cadastrar perguntas, nem integração com bancos de questões ou com o Google Drive.</li><li>Só duas das quatro salas de combate funcionam.</li><li>A área atrás da masmorra faz parte do cenário, mas ainda não tem função no jogo.</li><li>Como é possível repetir as salas e coletar as moedas de novo, o jogador pode juntar recursos sem responder a novas perguntas.</li><li>O tempo de dez segundos por pergunta pode atrapalhar em questões que pedem mais leitura.</li><li>O saldo de moedas é salvo localmente e pode ser alterado pelo usuário.</li><li>O jogo ainda não foi aplicado formalmente em sala de aula, então não há dados sobre efeitos na aprendizagem.</li></ul>
+            </section>
+            <section id="proximos" class="panel">
+                <h2><i class="fa-solid fa-flag"></i>Próximos passos</h2>
+                <ul><li>Modo multiplayer, com equipes de dois ou quatro estudantes em combates contra outras equipes, e ranking das equipes.</li><li>Sistema de perfis integrado ao SUAP, com professores e estudantes, para criar turmas e cadastrar questões sem mexer em arquivos.</li><li>Seleção de personagens, com skins e habilidades especiais.</li><li>Chefes com padrões de ataque diferentes e implementação das salas de combate que ainda não funcionam.</li><li>Expansão do castelo e novos itens nas lojas.</li><li>Ajuste da distribuição de recompensas e do tempo de resposta conforme o tipo de questão.</li><li>Versão WebGL, para dispositivos móveis e navegadores.</li></ul>
+            </section>
+            <section id="feedback" class="panel">
+                <h2><i class="fa-solid fa-comment-dots"></i>Encontrou um erro?</h2>
+                <p>Conte pra gente o que aconteceu e em qual momento do jogo. Escreva para <a class="mail" href="mailto:flavia.sousa@escolar.ifrn.edu.br"><i class="fa-solid fa-envelope"></i>flavia.sousa@escolar.ifrn.edu.br</a>.</p>
+            </section>
+
+        </main>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-identidade">
+            <span class="plate"><img src="imagens/ifrnGrande.png" alt="Instituto Federal do Rio Grande do Norte"></span>
+            <p><i class="fa-solid fa-graduation-cap"></i>Projeto desenvolvido para fins acadêmicos. &copy; 2026 BattleQuizz. Direitos reservados aos autores e ao IFRN.</p>
+        </div>
+    </footer>
+    <script src="site.js"></script>
+</body>
+</html>

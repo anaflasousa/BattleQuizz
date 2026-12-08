@@ -3,266 +3,168 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BattleQuizz</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Home | BattleQuizz</title>
+    <link rel="icon" href="imagens/caveira.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Quicksand:wght@600;700;800&family=Cinzel:wght@600;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <div class="tudo">
-        
-        <header>
-            <div class="nav-esq">
-                <div class="logoBQ">
-                    <i class="fa-solid fa-gamepad iconBQ"></i>
-                    <span class="nomeBQ">BattleQuizz</span>
-                </div>
+<body id="topo">
+    <!-- Cabeçalho: logo BattleQuizz à esquerda, IFRN à direita -->
+    <header class="site-header"><div class="in">
+        <a href="home.html" class="logo"><img src="imagens/caveira.png" alt="Caveira">BattleQuizz</a>
+        <nav><ul><li><a href="home.html" class="active">Home</a></li><li><a href="wiki.html">Wiki</a></li><li><a href="midia.html">Mídia</a></li><li><a href="att.html">Atualizações</a></li><li><a href="info.html">Sobre nós</a></li></ul></nav>
+        <a href="#download" class="btn sm"><i class="fa-solid fa-download"></i>Baixar jogo</a>
+        <a href="https://www.ifrn.edu.br" class="header-ifrn" target="_blank" rel="noopener" aria-label="IFRN"><img src="imagens/ifrnPequeno.png" alt="IFRN"></a>
+    </div></header>
+
+    <!-- Banner (arte arteMenu.jpg no fundo, definida no CSS) -->
+    <section class="hero">
+        <div class="in">
+            <h1><img class="hero-logo" src="imagens/logo.png" alt="BattleQuizz"></h1>
+            <div class="orn" style="max-width:340px;margin:6px 0 0"><span></span></div>
+            <p>Um jogo educativo medieval: responda às perguntas do professor, ganhe moedas e enfrente os monstros do castelo.</p>
+            <div class="acoes">
+                <a href="#download" class="btn"><i class="fa-solid fa-download"></i>Baixar o jogo</a>
+                <a href="wiki.html" class="btn ghost"><i class="fa-solid fa-book"></i>Explorar a wiki</a>
             </div>
-            
-            <nav>
-                <ul>
-                    <li><a href="home.html" class="active"><i class="fa-solid fa-house me-1"></i> Home</a></li>
-                    <li><a href="wiki.html"><i class="fa-solid fa-book me-1"></i> Wiki</a></li>
-                    <li><a href="midia.html"><i class="fa-solid fa-images me-1"></i> Mídia</a></li>
-                    <li><a href="att.html"><i class="fa-solid fa-bolt me-1"></i> Atualizações</a></li>
-                    <li><a href="info.html"><i class="fa-solid fa-users me-1"></i> Sobre nós</a></li>
-                </ul>
-            </nav>
-            
-            <div class="nav-direita">
-                <img src="ifrn.png" alt="IFRN" class="header-ifrn">
+            <div class="chips">
+                <span class="chip">Status: <b>Em desenvolvimento</b></span>
+                <span class="chip">Versão: <b>v1.0.4-beta</b></span>
             </div>
-        </header>
-
-
-        <div class="main">
-            
-            <aside class="sidebar-esq">
-                <h3><i class="fa-solid fa-compass me-2" style="color: #8b3a3a;"></i>Guia de navegação</h3>
-                <ul>
-                    <li data-target="#inicio">Inicio</li>
-                    <li data-target="#pdf">PDF</li>
-                    <li data-target="#introducao">Introdução</li>
-                    <li data-target="#diferencial">Mecânicas</li>
-                    <li data-target="#equipe">Equipe</li>
-                    <li data-target="#creditos">Créditos</li>
-                </ul>
-            </aside>
-
-   
-            <main class="img-centro">
-    
-                <div id="inicio" class="centro-cima">
-                    <img src="equipe.jpg" alt="Banner BattleQuizz" class="banner-img">
-                    <div class="title-overlay">
-                        <h1 class="main-title">BattleQuizz</h1>
-                    </div>
-                </div>
-
-                
-                <div class="centro-baixo">
-                    
-                    <h2 class="titulo"><i class="fa-solid fa-star me-2 text-dark-box"></i>Conheça o nosso jogo!<i class="fa-solid fa-star ms-2 text-dark-box"></i></h2>
-                    
-                    <div id="pdf" class="dark-box">
-                        <div class="badge-tcc"><i class="fa-solid fa-file-pdf me-2"></i>Download</div>
-                        <div class="box-highlight-text text-center">Se você se sentiu interessado pelo nosso projeto, dê uma lida no nosso TCC. Você pode baixar nossa monografia completa em PDF aqui, ler sobre o processo de criação e ver como tudo funciona...</div>
-                        <a href="#" class="btn-download"><i class="fa-solid fa-circle-arrow-down me-2"></i>BAIXE AQUI!</a>
-                    </div>
-
-                    
-                    <div id="introducao" class="dark-box align-start">
-                        <div class="badge-context"><i class="fa-solid fa-circle-info me-2"></i>Contexto</div>
-                        <div class="context-container">
-                            <div class="foto-placeholder">
-                                <img src="jogo.png" alt="Jogo" class="img-fluid rounded">
-                            </div>
-                            <p class="context-text m-0">
-                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam sit amet pretium lorem. Etiam posuere, massa eu feugiat tincidunt, quam mi volutpat turpis, quis consectetur neque lectus et ex. Integer quis magna id massa sagittis hendrerit. Maecenas luctus, orci ac imperdiet dapibus, sapien arcu malesuada odio.
-                            </p>
-                        </div>
-                    </div>
-
-                    
-                    <div id="diferencial" class="dark-box align-start">
-                        <div class="badge-context"><i class="fa-solid fa-wand-magic-sparkles me-2"></i>Diferencial</div>
-                        
-                        
-                        <div class="context-container">
-                            <div class="foto-placeholder">
-                                <img src="quiz.png" alt="Quiz" class="img-fluid rounded">
-                            </div>
-                            <p class="context-text m-0">
-                                <strong class="d-block text-danger mb-1"><i class="fa-solid fa-question-circle me-1"></i>Quiz</strong>
-                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam sit amet pretium lorem. Etiam posuere, massa eu feugiat tincidunt, quam mi volutpat turpis, quis consectetur neque lectus et ex.
-                            </p>
-                        </div>
-
-                        
-                        <div class="context-container">
-                            <div class="foto-placeholder">
-                                <img src="loja.png" alt="Loja" class="img-fluid rounded">
-                            </div>
-                            <p class="context-text m-0">
-                                <strong class="d-block text-danger mb-1"><i class="fa-solid fa-shop me-1"></i>Loja</strong>
-                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam sit amet pretium lorem. Etiam posuere, massa eu feugiat tincidunt, quam mi volutpat turpis, quis consectetur neque lectus et ex.
-                            </p>
-                        </div>
-
-                        
-                        <div class="context-container">
-                            <div class="foto-placeholder">
-                                <img src="player.png" alt="Player" class="img-fluid rounded">
-                            </div>
-                            <p class="context-text m-0">
-                                <strong class="d-block text-danger mb-1"><i class="fa-solid fa-user-shield me-1"></i>Player</strong>
-                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam sit amet pretium lorem. Etiam posuere, massa eu feugiat tincidunt, quam mi volutpat turpis, quis consectetur neque lectus et ex.
-                            </p>
-                        </div>
-                    </div>
-
-                    
-                    <div id="equipe" class="dark-box">
-                        <div class="badge-tcc"><i class="fa-solid fa-users me-2"></i>Equipe</div>
-                        
-                        <div class="team-container">
-                           
-                            <div class="team-member">
-                                <div class="member-photo-wrapper">
-                                    <div class="member-photo"></div>
-                                </div>
-                                <div class="member-name">Ana Lima</div>
-                                <div class="member-desc">Desenvolvedora </div>
-                                <div class="social-icons">
-                                    <a href="SEU_LINK_DO_LINKEDIN" target="_blank" class="icon-dot"><i class="fa-brands fa-linkedin-in"></i></a>
-                                    <a href="SEU_LINK_DO_GITHUB" target="_blank" class="icon-dot"><i class="fa-brands fa-github"></i></a>
-                                </div>
-                            </div>
-                            
-                            
-                            <div class="team-member">
-                                <div class="member-photo-wrapper">
-                                    <div class="member-photo"></div>
-                                </div>
-                                <div class="member-name">Ana Moisés</div>
-                                <div class="member-desc">Desenvolvedora </div>
-                                <div class="social-icons">
-                                    <a href="#" target="_blank" class="icon-dot"><i class="fa-brands fa-linkedin-in"></i></a>
-                                    <a href="#" target="_blank" class="icon-dot"><i class="fa-brands fa-github"></i></a>
-                                </div>
-                            </div>
-
-                            
-                            <div class="team-member">
-                                <div class="member-photo-wrapper">
-                                    <div class="member-photo"></div>
-                                </div>
-                                <div class="member-name">Maria Eloiza</div>
-                                <div class="member-desc">Desenvolvedora</div>
-                                <div class="social-icons">
-                                    <a href="#" target="_blank" class="icon-dot"><i class="fa-brands fa-linkedin-in"></i></a>
-                                    <a href="#" target="_blank" class="icon-dot"><i class="fa-brands fa-github"></i></a>
-                                </div>
-                            </div>
-
-                            
-                            <div class="team-member">
-                                <div class="member-photo-wrapper">
-                                    <div class="member-photo"></div>
-                                </div>
-                                <div class="member-name">Mayalle Moreira</div>
-                                <div class="member-desc">Desenvolvedora</div>
-                                <div class="social-icons">
-                                    <a href="#" target="_blank" class="icon-dot"><i class="fa-brands fa-linkedin-in"></i></a>
-                                    <a href="#" target="_blank" class="icon-dot"><i class="fa-brands fa-instagram"></i></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    
-                    <div class="dark-box align-start">
-                        <div class="orientador-title"><i class="fa-solid fa-graduation-cap me-2"></i>Orientador</div>
-                        <div class="orientador-content">
-                            <div class="orientador-photo-wrapper">
-                                <div class="orientador-photo"></div>
-                            </div>
-                            <div class="orientador-info">
-                                <h4>Prof. Diego Oliveira</h4>
-                                <p>Orientador e supervisor do projeto.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    
-                    <div id="creditos" class="dark-box align-start">
-                        <div class="badge-context"><i class="fa-solid fa-clapperboard me-2"></i>Créditos</div>
-                        <div class="credits-text">
-                            <p><i class="fa-solid fa-cube text-danger me-2"></i>Feito no <strong>Unity</strong> e <strong>Blender</strong></p>
-                            <p class="m-0"><i class="fa-solid fa-music text-danger me-2"></i>Design de Som: Produção interna</p>
-                        </div>
-                    </div>
-
-                </div>
-            </main>
-
-            
-            <aside class="sidebar-dir">
-                <div class="sidebar-right-title"><i class="fa-solid fa-circle-exclamation me-2"></i>Informações</div>
-                <div class="info-card-mini">
-                    <small class="d-block text-muted">Status</small>
-                    <span>Em Desenvolvimento</span>
-                </div>
-                <div class="info-card-mini mt-2">
-                    <small class="d-block text-muted">Versão</small>
-                    <span>v1.0.4-beta</span>
-                </div>
-            </aside>
-
         </div>
+    </section>
 
-        <!-- RODAPÉ  -->
-        <footer>
-            <div class="footer-content">
-                <p class="m-0"><i class="fa-solid fa-graduation-cap me-2"></i> Projeto desenvolvido estritamente para fins acadêmicos.</p>
-                <p class="m-0 mt-1 text-muted">&copy; 2026 BattleQuizz. Todos os direitos reservados aos autores e ao IFRN.</p>
-            </div>
-        </footer>
-
+    <!-- Faixa fina, texto centralizado -->
+    <div class="faixa-identidade">
+        <div class="faixa-identidade-conteudo">
+            <p>Teste seus conhecimentos. Enfrente os desafios.</p>
+        </div>
     </div>
 
-    
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <div class="page">
+        <aside class="toc">
+            <h3>Nesta página</h3>
+            <a href="#download">Baixar</a><a href="#sobre">Sobre o jogo</a><a href="#controles">Controles</a><a href="#mecanicas">Mecânicas</a><a href="#pdf">TCC</a><a href="#equipe">Equipe</a><a href="#creditos">Créditos</a>
+            <a href="#topo" class="topo"><i class="fa-solid fa-arrow-up"></i> Voltar ao topo</a>
+        </aside>
 
-    
-    <script>
-        document.addEventListener("DOMContentLoaded", () => {
-    
-    const menuItems = document.querySelectorAll('.sidebar-esq ul li');
-    
-    menuItems.forEach(item => {
-        item.addEventListener('click', () => {
-            // Pega o id que está no data-target (ex: #inicio, #pdf)
-            const targetId = item.getAttribute('data-target');
-            const targetElement = document.querySelector(targetId);
-            
-            if (targetElement) {
-               
-                targetElement.scrollIntoView({ 
-                    behavior: 'smooth', 
-                    block: 'start' 
-                });
-            } else {
-                // Caso falte o id em alguma div do HTML, avisa no console (F12)
-                console.warn(`Aviso: O elemento com o id "${targetId}" não foi encontrado no HTML.`);
-            }
-        });
-    });
+        <main>
+            <section id="download" class="panel">
+                <h2><i class="fa-solid fa-download"></i>Baixar o jogo</h2>
+                <div class="dl">
+                    <div class="card dl-main">
+                        <i class="fa-brands fa-windows"></i>
+                        <h3>BattleQuizz para Windows</h3>
+                        <p>Versão v1.0.4-beta &middot; 000 MB &middot; arquivo .zip</p>
+                        <a href="#" class="btn"><i class="fa-solid fa-circle-arrow-down"></i>Baixar agora</a>
+                        <small>O jogo está em desenvolvimento e pode ter erros. Conte pra gente se encontrar algum.</small>
+                    </div>
+                    <div class="card">
+                        <h3 style="margin-top:0;text-align:left">Requisitos</h3>
+                        <dl class="req">
+                            <dt>Sistema</dt><dd>Windows 10 ou superior</dd>
+                            <dt>Processador</dt><dd>Preencha aqui</dd>
+                            <dt>Memória</dt><dd>Preencha aqui</dd>
+                            <dt>Vídeo</dt><dd>Preencha aqui</dd>
+                            <dt>Espaço</dt><dd>Preencha aqui</dd>
+                        </dl>
+                    </div>
+                </div>
+                <h3>Como instalar</h3>
+                <ol class="passos">
+                    <li>Baixe o arquivo .zip pelo botão acima.</li>
+                    <li>Extraia a pasta em qualquer lugar do computador.</li>
+                    <li>Abra o arquivo do jogo e comece a jogar.</li>
+                </ol>
+            </section>
 
-});
-    </script>
+            <section id="sobre" class="panel">
+                <h2><i class="fa-solid fa-scroll"></i>Sobre o jogo</h2>
+                <div class="split">
+                    <img src="imagens/menu.jpg" alt="Menu principal do BattleQuizz">
+                    <p class="lead">Em um pequeno reino, o rei está no fim da vida e não tem herdeiros. Para escolher seu sucessor, ele reúne os interessados no trono e os põe à prova. Você é um dos guerreiros da disputa: responda às perguntas do professor e enfrente os monstros do castelo.</p>
+                </div>
+                <div class="cols2">
+                    <div><h3>Objetivo</h3><p>Responder às perguntas escolhidas pelo professor, ganhar moedas e usá-las para comprar armas, escudos e poções que ajudam a vencer os monstros e chefes das salas do castelo.</p></div>
+                    <div><h3>Para quem é</h3><p>Estudantes que querem revisar os conteúdos da escola de um jeito mais divertido, e professores que desejam uma ferramenta de apoio com questões elaboradas por eles mesmos.</p></div>
+                </div>
+            </section>
+
+            <section id="controles" class="panel">
+                <h2><i class="fa-solid fa-keyboard"></i>Como jogar</h2>
+                <img class="shot" src="imagens/controles.jpeg" alt="Mapa de controles do jogo: teclado e mouse">
+                <div class="teclas"><div class="tecla"><kbd>W A S D</kbd><span>Movimento (ou setas)</span></div><div class="tecla"><kbd>Espaço</kbd><span>Pular</span></div><div class="tecla"><kbd>Shift</kbd><span>Correr</span></div><div class="tecla"><kbd>E</kbd><span>Interagir</span></div><div class="tecla"><kbd>Q</kbd><span>Beber poção</span></div><div class="tecla"><kbd>Tab</kbd><span>Abrir inventário</span></div><div class="tecla"><kbd>1 – 9</kbd><span>Slots do inventário</span></div><div class="tecla"><kbd>Botão esquerdo</kbd><span>Atacar / arremessar poção</span></div><div class="tecla"><kbd>Botão direito</kbd><span>Usar escudo</span></div></div>
+            </section>
+
+            <section id="mecanicas" class="panel">
+                <h2><i class="fa-solid fa-wand-magic-sparkles"></i>Mecânicas</h2>
+                <div class="grid"><article class="card feature"><div class="ph"><i class="fa-solid fa-circle-question"></i></div><div><h3>Quiz</h3><p>Perguntas de múltipla escolha com quatro alternativas, feitas pelos professores. Cada questão tem 10 segundos, e acertar rápido rende mais moedas.</p></div></article><article class="card feature"><div class="ph"><i class="fa-solid fa-shield-halved"></i></div><div><h3>Combate</h3><p>Ataque com o botão esquerdo do mouse e proteja-se com o escudo no botão direito.</p></div></article><article class="card feature"><div class="ph"><i class="fa-solid fa-flask-vial"></i></div><div><h3>Inventário e poções</h3><p>Guarde itens nos slots de 1 a 9, beba poções com Q ou arremesse-as nos inimigos.</p></div></article><article class="card feature"><div class="ph"><i class="fa-solid fa-chess-rook"></i></div><div><h3>Castelo</h3><p>Explore o castelo, enfrente monstros e chefes nas salas de combate e colete moedas nas salas de recompensa.</p></div></article><article class="card feature"><div class="ph"><i class="fa-solid fa-shop"></i></div><div><h3>Loja</h3><p>Troque suas moedas por armas, escudos e poções na loja de poções da cidade.</p></div></article></div>
+            </section>
+
+            <section id="pdf" class="panel">
+                <h2><i class="fa-solid fa-file-pdf"></i>Nosso TCC</h2>
+                <p class="lead"><em>Battle Quiz: desenvolvimento de um jogo educativo voltado à aprendizagem interativa.</em></p>
+                <p>O trabalho apresenta como o jogo foi criado para integrar a revisão de conteúdos escolares a elementos de aventura e progressão dos jogos digitais, com perguntas elaboradas pelos professores. Está tudo na monografia: pesquisa, decisões de design, desenvolvimento e resultados.</p>
+                <div class="chips" style="margin:0 0 20px"><span class="chip">Jogos educativos</span><span class="chip">Gamificação</span><span class="chip">Educação</span><span class="chip">Unity</span><span class="chip">Jogos 3D</span></div>
+                <a href="docs/Battle-Quiz-TCC.pdf" class="btn ghost" download><i class="fa-solid fa-circle-arrow-down"></i>Baixar PDF</a>
+                <h3>Como citar</h3>
+                <p class="cita">SOUSA, Ana Flávia Lima de; SILVA, Maria Eloiza de Lima da; LIMA, Mayalle Moreira da Silva. <b>Battle Quiz: desenvolvimento de um jogo educativo voltado à aprendizagem interativa</b>. 2026. Trabalho de Conclusão de Curso (Técnico em Informática) – Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte, Campus Parnamirim, Parnamirim, 2026. Orientador: Prof. Me. Diego Oliveira.</p>
+            </section>
+
+            <!-- Equipe: cada cartão é um link para Sobre nós -->
+            <section id="equipe" class="panel">
+                <h2><i class="fa-solid fa-users"></i>Equipe</h2>
+                <div class="grid">
+                    <a class="card equipe-link" href="info.html#equipe" aria-label="Ana Lima: conhecer na página Sobre nós">
+                        <div class="avatar"></div>
+                        <h3>Ana Lima</h3>
+                        <p class="papel">Desenvolvedora</p>
+                    </a>
+                    <a class="card equipe-link" href="info.html#equipe" aria-label="Maria Eloiza: conhecer na página Sobre nós">
+                        <div class="avatar"></div>
+                        <h3>Maria Eloiza</h3>
+                        <p class="papel">Desenvolvedora</p>
+                    </a>
+                    <a class="card equipe-link" href="info.html#equipe" aria-label="Mayalle Moreira: conhecer na página Sobre nós">
+                        <div class="avatar"></div>
+                        <h3>Mayalle Moreira</h3>
+                        <p class="papel">Desenvolvedora</p>
+                    </a>
+                </div>
+                <h3>Orientador</h3>
+                <div class="grid um">
+                    <a class="card equipe-link" href="info.html#equipe" aria-label="Prof. Me. Diego Oliveira: conhecer na página Sobre nós">
+                        <div class="avatar"></div>
+                        <h3>Prof. Me. Diego Oliveira</h3>
+                        <p class="papel">Orientador do projeto</p>
+                    </a>
+                </div>
+            </section>
+
+            <section id="creditos" class="panel">
+                <h2><i class="fa-solid fa-feather-pointed"></i>Créditos</h2>
+                <div class="cols2">
+                    <div><h3>Ferramentas</h3><ul><li>Unity e linguagem C#</li><li>Blender</li><li>Figma (interfaces)</li><li>Mixamo (personagens 3D e animações)</li></ul></div>
+                    <div><h3>Arte e som</h3><ul><li>Arte e interface: equipe</li><li>Design de som: produção interna</li></ul></div>
+                    <div><h3>Agradecimentos</h3><p>Escreva aqui quem ajudou: professores, colegas, testadores, família.</p></div>
+                </div>
+                <h3>Contato</h3>
+                <p>Dúvidas, sugestões ou relato de erro: <a class="mail" href="mailto:flavia.sousa@escolar.ifrn.edu.br"><i class="fa-solid fa-envelope"></i>flavia.sousa@escolar.ifrn.edu.br</a></p>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Rodapé: logo IFRN e texto centralizados -->
+    <footer class="site-footer">
+        <div class="footer-identidade">
+            <span class="plate"><img src="imagens/ifrnGrande.png" alt="Instituto Federal do Rio Grande do Norte"></span>
+            <p><i class="fa-solid fa-graduation-cap"></i>Projeto desenvolvido para fins acadêmicos. &copy; 2026 BattleQuizz. Direitos reservados aos autores e ao IFRN.</p>
+        </div>
+    </footer>
+    <script src="site.js"></script>
 </body>
 </html>
