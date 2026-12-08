@@ -40,9 +40,10 @@ img { max-width: 100%; }
 }
 .site-header nav a:hover { color: var(--texto); }
 .site-header nav a.active { color: var(--ouro); border-bottom-color: var(--ouro); }
+.header-ifrn { max-height: 36px; }
 
 /* ---------- Destaques de topo ---------- */
-.hero { position: relative; display: flex; align-items: center; }
+.hero { position: relative; min-height: min(80vh, 640px); display: flex; align-items: center; background: linear-gradient(180deg, rgba(0,0,0,0) 65%, var(--bg) 100%), url('imagens/arte-menu.jpg') right 8% / cover no-repeat, radial-gradient(ellipse at 75% 40%, rgba(139,58,58,.5), transparent 60%), #000; }
 .hero .in { max-width: 1200px; width: 100%; margin: 0 auto; padding: 40px 24px 70px; }
 .hero h1 { font-family: var(--titulo); font-size: clamp(40px, 7vw, 76px); line-height: 1.05; letter-spacing: 2px; }
 .hero p { max-width: 520px; margin: 14px 0 22px; color: var(--texto); font-size: 18px; }
@@ -132,10 +133,12 @@ img { max-width: 100%; }
 @media (max-width: 900px) {
     .site-header .in { flex-wrap: wrap; justify-content: center; }
     .site-header nav ul { flex-wrap: wrap; justify-content: center; }
+    .header-ifrn { display: none; }
     .page { grid-template-columns: 1fr; gap: 20px; padding-top: 24px; }
     .toc { position: static; display: flex; flex-wrap: wrap; gap: 6px; }
     .toc h3 { width: 100%; margin: 0; }
     .toc a { border: 1px solid var(--linha); border-radius: 99px; padding: 5px 14px; }
+    .hero { min-height: 480px; background-position: 70% center; }
     .panel { padding: 24px 20px; }
     .split { grid-template-columns: 1fr; }
 }
@@ -193,54 +196,39 @@ details p { padding: 0 18px; margin: 0 0 14px !important; }
 @media (max-width: 900px) {
     .dl { grid-template-columns: 1fr; }
     .site-footer .in { justify-content: center; text-align: center; }
+    .hero { background: linear-gradient(90deg, rgba(0,0,0,.8), rgba(0,0,0,.15)), linear-gradient(180deg, rgba(0,0,0,0) 65%, var(--bg) 100%), url('imagens/arte-menu.jpg') 70% center / cover no-repeat, #000; }
 }
 
 /* Título do banner: se o logo não carregar, o texto aparece bem formatado */
 .hero h1 { font-family: var(--titulo); font-size: clamp(44px, 7vw, 76px); line-height: 1.1; letter-spacing: 2px; }
 
-/* Ajustes solicitados para a Home */
-.hero {
-    min-height: 68vh;
-    background: linear-gradient(90deg, rgba(0,0,0,.86) 0%, rgba(0,0,0,.48) 48%, rgba(0,0,0,.2) 100%),
-               linear-gradient(180deg, rgba(0,0,0,.12) 55%, var(--bg) 100%),
-               url('imagens/arteMenu.jpg') center 35% / cover no-repeat;
-}
-.site-header .in { gap: 14px; }
-.hero .in { position: relative; z-index: 2; padding-top: 40px; }
-.faixa-identidade { background: var(--panel); border-top: 1px solid var(--linha); border-bottom: 1px solid var(--linha); }
-.faixa-identidade-conteudo { min-height: 76px; display: flex; justify-content: center; align-items: center; padding: 12px 20px; }
-.faixa-identidade-conteudo p { margin: 0; color: var(--ouro); font-family: var(--titulo); font-size: clamp(14px, 1.7vw, 21px); letter-spacing: 1.5px; text-align: center; text-transform: uppercase; }
-.equipe-link { cursor: pointer; }
-.equipe-link:focus-visible { outline: 2px solid var(--ouro); outline-offset: 4px; }
-.footer-identidade { max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-align: center; }
-.footer-identidade .plate { display: inline-flex; background: #fff; padding: 7px 12px; border-radius: 4px; }
-.footer-identidade .plate img { display: block; height: 42px; width: auto; }
-.footer-identidade p { margin: 0; text-align: center; }
+/* Faixa de destaques logo abaixo do banner */
+.faixa { background: var(--panel); border-top: 1px solid var(--linha); border-bottom: 1px solid var(--linha); }
+.faixa .in { max-width: 1200px; margin: 0 auto; padding: 22px 24px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; text-align: center; }
+.faixa b { display: block; font-family: var(--titulo); font-size: 24px; color: var(--ouro); line-height: 1.2; }
+.faixa span { font-size: 13px; color: var(--suave); font-weight: 700; }
+.faixa .in > div + div { border-left: 1px solid var(--linha); }
 @media (max-width: 700px) {
-    .hero { min-height: 540px; background-position: 62% center; }
-    .hero .in { padding-top: 40px; }
-    .faixa-identidade-conteudo { min-height: 66px; }
+    .faixa .in { grid-template-columns: 1fr 1fr; }
+    .faixa .in > div:nth-child(3) { border-left: 0; }
 }
 
 /* Citação do TCC */
 .cita { font-size: 14px; color: var(--suave) !important; border-left: 3px solid var(--vinho); padding: 6px 0 6px 16px; }
 .cita b { color: var(--texto); }
 
-/* Cabeçalho: símbolo do IFRN (ifrnPequeno.png) no canto direito */
-.header-ifrn { display: inline-flex; align-items: center; flex-shrink: 0; }
-.header-ifrn img { display: block; height: 42px; width: auto; max-width: none; }
-.logo img { height: 42px; }
-@media (max-width: 700px) { .header-ifrn img, .logo img { height: 34px; } }
+/* Sobre nós: foto grande e lista de contato */
+.avatar.grande { width: 120px; height: 150px; border-radius: 60px 60px 6px 6px; }
+.contato { list-style: none; padding: 0 !important; }
+.contato li { display: flex; align-items: center; gap: 14px; margin: 14px 0; }
+.contato li > i { flex: none; width: 38px; height: 38px; display: grid; place-items: center; border: 1px solid var(--linha); border-radius: 50%; color: var(--ouro); }
+.contato small { display: block; color: var(--suave); font-size: 12px; }
+.contato a { color: var(--texto); text-decoration-color: var(--ouro); text-underline-offset: 3px; word-break: break-all; }
+.contato a:hover { color: var(--ouro); }
 
-/* Equipe: cartões que são links */
-a.equipe-link { display: block; text-decoration: none; color: inherit; }
-a.equipe-link:hover h3 { color: var(--texto); }
-.grid.um { grid-template-columns: minmax(200px, 260px); }
-
-/* Créditos: e-mail de contato */
-.panel a.mail { color: var(--ouro); font-weight: 800; text-decoration: none; border-bottom: 1px solid var(--linha); }
-.panel a.mail i { margin-right: 8px; }
-.panel a.mail:hover { color: var(--texto); border-bottom-color: var(--ouro); }
-
-/* kbd no texto */
-.panel p kbd, .panel li kbd { font-family: var(--corpo); font-weight: 800; font-size: 12px; padding: 1px 8px; background: var(--bg); border: 1px solid var(--ouro); border-radius: 4px; box-shadow: 0 2px 0 var(--linha); color: var(--ouro); white-space: nowrap; }
+/* Sobre nós: cartões de perfil com dados de contato escritos */
+.perfil .dados { list-style: none; padding: 12px 0 0 !important; margin-top: 14px; border-top: 1px solid var(--linha); text-align: left; }
+.perfil .dados li { display: flex; align-items: center; gap: 10px; margin: 8px 0; font-size: 13px; }
+.perfil .dados i { flex: none; width: 16px; text-align: center; color: var(--ouro); }
+.perfil .dados a { color: var(--texto); text-decoration: none; word-break: break-all; }
+.perfil .dados a:hover { color: var(--ouro); text-decoration: underline; }
